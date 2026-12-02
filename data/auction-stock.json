@@ -1,8 +1,8 @@
 {
  "updated": "2026-11-30T19:35:34Z",
  "updated_uk": "30 Nov 2026, 19:35 UK",
- "checked": "2026-11-30T19:35:34Z",
- "checked_uk": "30 Nov 2026, 19:35 UK",
+ "checked": "2026-12-02T03:14:25Z",
+ "checked_uk": "02 Dec 2026, 03:14 UK",
  "sources": {
   "BTG Eddisons": {
    "lots": 0,
@@ -12,7 +12,7 @@
   "Savills": {
    "lots": 0,
    "status": "warning",
-   "detail": "0 DN15-DN20 lots in 3 upcoming catalogues (338 scanned, 8 sold/withdrawn skipped)"
+   "detail": "0 DN15-DN20 lots in 3 upcoming catalogues (346 scanned, 18 sold/withdrawn skipped)"
   },
   "Bond Wolfe": {
    "lots": 0,
@@ -22,7 +22,7 @@
   "SDL Property Auctions": {
    "lots": 0,
    "status": "warning",
-   "detail": "0 DN15-DN20 lot(s) from 11 local candidates scanned (0 already-auctioned skipped) - zero-stock day: no current local lots listed (not an error)"
+   "detail": "0 DN15-DN20 lot(s) from 7 local candidates scanned (0 already-auctioned skipped) - zero-stock day: no current local lots listed (not an error)"
   }
  },
  "lots": []
