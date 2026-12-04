@@ -1,18 +1,18 @@
 {
  "updated": "2026-11-30T19:35:34Z",
  "updated_uk": "30 Nov 2026, 19:35 UK",
- "checked": "2026-12-03T07:58:02Z",
- "checked_uk": "03 Dec 2026, 07:58 UK",
+ "checked": "2026-12-04T15:10:26Z",
+ "checked_uk": "04 Dec 2026, 15:10 UK",
  "sources": {
   "BTG Eddisons": {
    "lots": 0,
    "status": "warning",
-   "detail": "0 current DN15-DN20 lots in Scunthorpe search (total=12 rows scanned) - zero-stock day or source layout change; verify manually if it persists for >1 week"
+   "detail": "0 current DN15-DN20 lots in Scunthorpe search (total=17 rows scanned) - zero-stock day or source layout change; verify manually if it persists for >1 week"
   },
   "Savills": {
    "lots": 0,
    "status": "warning",
-   "detail": "0 DN15-DN20 lots in 3 upcoming catalogues (345 scanned, 18 sold/withdrawn skipped)"
+   "detail": "0 DN15-DN20 lots in 3 upcoming catalogues (348 scanned, 29 sold/withdrawn skipped)"
   },
   "Bond Wolfe": {
    "lots": 0,
@@ -22,7 +22,7 @@
   "SDL Property Auctions": {
    "lots": 0,
    "status": "warning",
-   "detail": "0 DN15-DN20 lot(s) from 7 local candidates scanned (0 already-auctioned skipped) - zero-stock day: no current local lots listed (not an error)"
+   "detail": "0 DN15-DN20 lot(s) from 2 local candidates scanned (0 already-auctioned skipped) - zero-stock day: no current local lots listed (not an error)"
   }
  },
  "lots": []
